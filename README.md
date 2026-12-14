@@ -33,8 +33,8 @@ This project performs Exploratory Data Analysis (EDA) on an insurance dataset to
 Insurance-Data-Analysis-EDA/
 │
 ├── Insurance_EDA.ipynb
-├── insurance.csv
-└── README.md
+├── README.md
+└── insurance.csv
 ```
 
 ## 📈 Key Insights
